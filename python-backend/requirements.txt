@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+openai
+llama-index>=0.10.0
+python-multipart
+PyMuPDF
